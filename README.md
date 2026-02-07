@@ -1,7 +1,7 @@
 
 # RE RubelWise: Financial Literacy Game
 
-RubelWise is an interactive web-based role-playing game designed to teach financial literacy through real-life Nigerian scenarios. Navigate "Poverty," invest in the "Russian Stock Exchange," and build your wealth.
+RubelWise is an interactive web-based role-playing game designed to teach financial literacy through real-life Russian scenarios. Navigate "Poverty," invest in the "Russian Stock Exchange," and build your wealth.
 
 ## 🚀 Live Link
 You can host this project easily on **Vercel** or **GitHub Pages**.
